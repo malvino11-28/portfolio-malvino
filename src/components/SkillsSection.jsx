@@ -31,7 +31,7 @@ const skills = [
   // Tools
   { name: "Git/GitHub", level: 65, leveln: "Intermediário", category: "tools" },
   {
-    name: "VS Code",
+    name: "Codex",
     level: 70,
     leveln: "Intermediário/avançado",
     category: "tools",

@@ -8,7 +8,7 @@ const projects = [
     description:
       "Aplicação full-stack desenvolvida com React, Tailwind, Laravel e PostgreSQL para gestão do RPG de mesa VOF.",
     image: "/projects/image5.png",
-    tags: ["PostgreSQL", "Laravel", "React"],
+    tags: ["Postgre", "Laravel", "React", "Codex"],
     deployURL: "https://maiden-gate-six.vercel.app",
     githubURL: "https://github.com/malvino11-28/maiden-gate",
   },
@@ -18,7 +18,7 @@ const projects = [
     description:
       "Reaproveitamento de um Samsung Galaxy S10+ como desktop ARM com Debian, XFCE, Termux e Samsung DeX.",
     image: "/projects/image6.png",
-    tags: ["Shell", "Linux", "Android"],
+    tags: ["Shell", "Linux", "Android", "Codex"],
     deployURL: "#",
     githubURL: "https://github.com/malvino11-28/linudex",
   },
