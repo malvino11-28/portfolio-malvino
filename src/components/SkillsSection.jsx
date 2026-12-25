@@ -3,12 +3,6 @@ import { cn } from "@/lib/utils";
 const skills = [
   // Frontend
   {
-    name: "HTML/CSS",
-    level: 65,
-    leveln: "Intermediário",
-    category: "frontend",
-  },
-  {
     name: "JavaScript",
     level: 60,
     leveln: "Intermediário",
@@ -24,27 +18,20 @@ const skills = [
 
   // Backend
   { name: "Node.js", level: 55, leveln: "Básico", category: "backend" },
-  { name: "Express", level: 50, leveln: "Básico", category: "backend" },
-  { name: "PHP", level: 50, leveln: "Básico", category: "backend" },
-  { name: "MySQL", level: 60, leveln: "Básico", category: "backend" },
+  { name: "Express", level: 60, leveln: "Intermediário", category: "backend" },
+  { name: "MySQL", level: 60, leveln: "Intermediário", category: "backend" },
   {
     name: "PostgreSQL",
-    level: 50,
+    level: 40,
     leveln: "Básico",
     category: "backend",
   },
-  { name: "Laravel", level: 50, leveln: "Básico", category: "backend" },
+  { name: "Laravel", level: 30, leveln: "Iniciante", category: "backend" },
 
   // Tools
   { name: "Git/GitHub", level: 65, leveln: "Intermediário", category: "tools" },
   {
     name: "VS Code",
-    level: 70,
-    leveln: "Intermediário/avançado",
-    category: "tools",
-  },
-  {
-    name: "Dev-C++",
     level: 70,
     leveln: "Intermediário/avançado",
     category: "tools",

@@ -10,21 +10,23 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Desenvolvedor Web em formação
+              Desenvolvedor em formação
             </h3>
 
             <p className="text-muter-foreground">
-              Análise e Desenvolvimento de Sistemas, com foco em aplicações Web.
-              2 anos de experiência de estudos em lógica de programação, Node.js
-              e APIs. Focado em autonomia, organização e eficiência.
+              Atualmente estou cursando Análise e Desenvolvimento de Sistemas no
+              4° semestre na UNOESTE. 2 anos de experiência de estudos em lógica
+              de programação, Full Stack e APIs. Focado na busca constante de
+              conhecimento.
             </p>
 
             <p className="text-muter-foreground">
               Também possuo conhecimentos em React aplicados em projetos de
               estudo, incluindo este portfólio. Atualmente busco minha primeira
-              oportunidade na área de desenvolvimento para evoluir na prática e
-              contribuir em projetos reais, já tendo experiência como estagiário
-              com foco em organização de dados e suporte interno.
+              oportunidade na área de TI para evoluir na prática, contribuir em
+              projetos reais e obter proeficiência em stacks, já tendo
+              experiência como estagiário com foco em organização de dados e
+              suporte interno.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -82,7 +84,8 @@ export const AboutSection = () => {
                     Lógica e Estrutura de Dados
                   </h4>
                   <p className="text-muted-foreground">
-                    Foco em resolução de problemas e organização de código
+                    Foco em resolução de problemas, organização de código e
+                    criatividade
                   </p>
                 </div>
               </div>
