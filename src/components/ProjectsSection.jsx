@@ -24,13 +24,13 @@ const projects = [
   },
   {
     id: 3,
-    title: "Portfólio pessoal",
+    title: "SIGAC",
     description:
-      "Aplicação web desenvolvida com React e Tailwind CSS para apresentação de projetos, habilidades e contato. ",
-    image: "/projects/image2.png",
-    tags: ["React", "Tailwind", "EmailJS", "Vite"],
-    deployURL: "https://portfolio-malvino.vercel.app/",
-    githubURL: "https://github.com/malvino11-28/portfolio-malvino",
+      "Sistema Full Stack comercial, permitindo desde gestão administrativa até uso funcional como cliente.",
+    image: "/projects/image.png",
+    tags: ["Node", "Bootstrap", "MySQL", "ERS"],
+    deployURL: "#",
+    githubURL: "https://github.com/malvino11-28/pi-II",
   },
   {
     id: 4,
@@ -44,13 +44,13 @@ const projects = [
   },
   {
     id: 5,
-    title: "Autenticador Flask",
+    title: "Portfólio pessoal",
     description:
-      "Sistema de autenticação desenvolvido com Flask e MySQL, permitindo cadastro e login de usuários.",
-    image: "/projects/image.png",
-    tags: ["Python", "Flask", "MySQL"],
-    deployURL: "autenticador-flask-production.up.railway.app/",
-    githubURL: "https://github.com/malvino11-28/Autenticador-Flask",
+      "Aplicação web desenvolvida com React e Tailwind CSS para apresentação de projetos, habilidades e contato. ",
+    image: "/projects/image2.png",
+    tags: ["React", "Tailwind", "EmailJS", "Vite"],
+    deployURL: "https://portfolio-malvino.vercel.app/",
+    githubURL: "https://github.com/malvino11-28/portfolio-malvino",
   },
   {
     id: 6,
