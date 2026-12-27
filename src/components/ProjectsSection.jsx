@@ -19,7 +19,7 @@ const projects = [
       "Reaproveitamento de um Samsung Galaxy S10+ como desktop ARM com Debian, XFCE, Termux e Samsung DeX.",
     image: "/projects/image6.png",
     tags: ["Shell", "Linux", "Android", "Codex"],
-    deployURL: "#",
+    deployURL: "https://linudex-website.vercel.app",
     githubURL: "https://github.com/malvino11-28/linudex",
   },
   {
